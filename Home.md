@@ -56,14 +56,7 @@ Cet onglet vous permet de lancer des chronomètres pour chaque tâche dans une l
 
 
 ### Onglet "Options"
-Cet onglet vous permet de configurer les paramètres de l'actualisation. Vous pouvez également activer ou désactiver l'actualisation à l'aide d'un bouton. Vous pouvez également configurer la durée de l'actualisation.
-
-<a href="https://zupimages.net/viewer.php?id=23/10/e5un.png"><img src="https://zupimages.net/up/23/10/e5un.png" alt="" /></a>
-### Panel "tool"
-
-<a href="https://zupimages.net/viewer.php?id=23/10/wphf.png"><img src="https://zupimages.net/up/23/10/wphf.png" alt="" /></a>
-
-
+Cet onglet vous permet de configurer les paramètres d'affichage de la liste des taches afficher masque la date et la récurrence 
 ***
 
 ### Contribute
