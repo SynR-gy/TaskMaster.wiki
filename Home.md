@@ -11,7 +11,7 @@ En conclusion, si vous cherchez un outil de gestion de tâches simple et efficac
 N'hésitez pas à l'essayer et à nous faire part de vos commentaires et suggestions pour améliorer encore davantage cet addon.
 
 
-###  3D VIEW
+#  3D VIEW
 <a href="https://zupimages.net/viewer.php?id=23/13/meol.png"><img src="https://zupimages.net/up/23/13/meol.png" alt="" /></a>
 
 
@@ -19,7 +19,7 @@ N'hésitez pas à l'essayer et à nous faire part de vos commentaires et suggest
 
 
 
- ### Installation
+ # Installation
 > 1. Téléchargez le fichier zip de Task Master.
 > 1. Ouvrez Blender et allez dans le menu "Préférences".
 > 1. Sélectionnez "Add-ons" et cliquez sur le bouton "Installer".
@@ -46,6 +46,7 @@ Cet onglet vous permet d'accéder aux autres onglets et de configurer les param�
 Cet onglet vous permet de créer et de gérer des tâches dans une liste UI. Vous pouvez ajouter, supprimer et déplacer des tâches dans la liste. Vous pouvez également exporter des tâches au format CSV. Lorsque vous ajoutez une tâche, une fenêtre contextuelle vous permet de modifier les paramètres tels que le nom, la description, la date de création et la date limite de la tâche. Vous pouvez également activer ou désactiver la date limite de la tâche à l'aide d'un bouton. Dans la liste UI, vous pouvez modifier la couleur de chaque tâche et afficher des informations telles que le nom, la description, la date de création et l'état actuel de la tâche.
 
 ### popup d'ajouts d'une tache:
+
 <a href="https://zupimages.net/viewer.php?id=23/13/vqvw.png"><img src="https://zupimages.net/up/23/13/vqvw.png" alt="" /></a>
 
 
@@ -57,7 +58,8 @@ Cet onglet vous permet de configurer les paramètres d'affichage de la liste des
 
 ### Onglet "Chronomètres"
 Cet onglet vous permet d'ajouter des timers ou des chronos suivant l'options cocher  dans une liste . Vous pouvez également mettre en pause, remettre à zéro .
-Pour les chronos la fonction de son est mise en place a choisir depuis le panneau préfères de l'addon 
+Pour les chronos la fonction de son est mise en place a choisir depuis le panneau préfères de l'addon .
+
 <a href="https://zupimages.net/viewer.php?id=23/13/0m4g.png"><img src="https://zupimages.net/up/23/13/0m4g.png" alt="" /></a>
 
 ### "Préférence addon"
