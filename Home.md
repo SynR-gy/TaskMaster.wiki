@@ -60,11 +60,15 @@ Cet onglet vous permet d'ajouter des timers ou des chronos suivant l'options coc
 Pour les chronos la fonction de son est mise en place a choisir depuis le panneau préfères de l'addon 
 <a href="https://zupimages.net/viewer.php?id=23/13/0m4g.png"><img src="https://zupimages.net/up/23/13/0m4g.png" alt="" /></a>
 
-### "Preference addon"
-tt les reglage pour l'addon sont ici chemin d'export pour les taches , le volume et le type de son pour les chronometres 
+### "Préférence addon"
+tt les réglage pour l'addon sont ici chemin d'export pour les taches , le volume et le type de son pour les chronomètres , verification des versions d'update 
 
 <a href="https://zupimages.net/viewer.php?id=23/13/ug7n.png"><img src="https://zupimages.net/up/23/13/ug7n.png" alt="" /></a>
-"reglage des sons"
+
+
+"réglage des sons"
+
+
 <a href="https://zupimages.net/viewer.php?id=23/13/sta0.png"><img src="https://zupimages.net/up/23/13/sta0.png" alt="" /></a>
 ***
 ### Contribute
