@@ -36,7 +36,7 @@ N'hésitez pas à l'essayer et à nous faire part de vos commentaires et suggest
 > 1. Accédez à l'onglet "Options" pour configurer les paramètres de l'actualisation.
 > 1. Dans l'onglet "Tâches" pour créer une tâche appuyer sur + et sur - pour la supprimer
 ### popup d'ajouts d'une tache:
-<a href="https://zupimages.net/viewer.php?id=23/10/8d3c.png"><img src="https://zupimages.net/up/23/10/8d3c.png" alt="" /></a>
+<a href="https://zupimages.net/viewer.php?id=23/13/vqvw.png"><img src="https://zupimages.net/up/23/13/vqvw.png" alt="" /></a>
 
 # Interface
 Task Master se trouve dans le panneau de la touche 'N' dans Blender. Il possède plusieurs onglets :
@@ -47,7 +47,7 @@ Cet onglet vous permet d'accéder aux autres onglets et de configurer les param�
 ### Onglet "Tâches"
 Cet onglet vous permet de créer et de gérer des tâches dans une liste UI. Vous pouvez ajouter, supprimer et déplacer des tâches dans la liste. Vous pouvez également exporter des tâches au format CSV. Lorsque vous ajoutez une tâche, une fenêtre contextuelle vous permet de modifier les paramètres tels que le nom, la description, la date de création et la date limite de la tâche. Vous pouvez également activer ou désactiver la date limite de la tâche à l'aide d'un bouton. Dans la liste UI, vous pouvez modifier la couleur de chaque tâche et afficher des informations telles que le nom, la description, la date de création et l'état actuel de la tâche.
 
-<a href="https://zupimages.net/viewer.php?id=23/10/dhgd.png"><img src="https://zupimages.net/up/23/10/dhgd.png" alt="" /></a>
+<a href="https://zupimages.net/viewer.php?id=23/13/a06s.png"><img src="https://zupimages.net/up/23/13/a06s.png" alt="" /></a>
 
 
 ### Onglet "Chronomètres"
