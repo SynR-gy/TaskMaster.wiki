@@ -56,10 +56,16 @@ Cet onglet vous permet de configurer les paramètres d'affichage de la liste des
 
 
 ### Onglet "Chronomètres"
-Cet onglet vous permet de lancer des chronomètres pour chaque tâche dans une liste UI. Vous pouvez également mettre en pause, remettre à zéro ou activer un compte à rebours pour les tâches qui ont une date limite. Dans la liste UI, vous pouvez afficher des informations telles que le nom, la couleur et l'état actuel de chaque tâche.
+Cet onglet vous permet d'ajouter des timers ou des chronos suivant l'options cocher  dans une liste . Vous pouvez également mettre en pause, remettre à zéro .
+Pour les chronos la fonction de son est mise en place a choisir depuis le panneau préfères de l'addon 
 <a href="https://zupimages.net/viewer.php?id=23/13/0m4g.png"><img src="https://zupimages.net/up/23/13/0m4g.png" alt="" /></a>
 
+### "Preference addon"
+tt les reglage pour l'addon sont ici chemin d'export pour les taches , le volume et le type de son pour les chronometres 
 
+<a href="https://zupimages.net/viewer.php?id=23/13/ug7n.png"><img src="https://zupimages.net/up/23/13/ug7n.png" alt="" /></a>
+"reglage des sons"
+<a href="https://zupimages.net/viewer.php?id=23/13/sta0.png"><img src="https://zupimages.net/up/23/13/sta0.png" alt="" /></a>
 ***
 ### Contribute
 Aidez-moi à maintenir Task Master et à jour en signalant tout problème ici , merci ! :-D:  ----https://github.com/synnrgy/Task_Master_Wiki/issues/1-----
