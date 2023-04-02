@@ -49,15 +49,15 @@ Cet onglet vous permet de créer et de gérer des tâches dans une liste UI. Vou
 
 <a href="https://zupimages.net/viewer.php?id=23/13/a06s.png"><img src="https://zupimages.net/up/23/13/a06s.png" alt="" /></a>
 
+### sous Onglet "Options"
+Cet onglet vous permet de configurer les paramètres d'affichage de la liste des taches afficher masque la date et la récurrence 
+***
 
 ### Onglet "Chronomètres"
 Cet onglet vous permet de lancer des chronomètres pour chaque tâche dans une liste UI. Vous pouvez également mettre en pause, remettre à zéro ou activer un compte à rebours pour les tâches qui ont une date limite. Dans la liste UI, vous pouvez afficher des informations telles que le nom, la couleur et l'état actuel de chaque tâche.
 <a href="https://zupimages.net/viewer.php?id=23/13/0m4g.png"><img src="https://zupimages.net/up/23/13/0m4g.png" alt="" /></a>
 
 
-### Onglet "Options"
-Cet onglet vous permet de configurer les paramètres d'affichage de la liste des taches afficher masque la date et la récurrence 
-***
 
 ### Contribute
 Aidez-moi à maintenir Task Master et à jour en signalant tout problème ici , merci ! :-D:  ----https://github.com/synnrgy/Task_Master_Wiki/issues/1-----
