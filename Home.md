@@ -52,7 +52,7 @@ Cet onglet vous permet de créer et de gérer des tâches dans une liste UI. Vou
 
 ### Onglet "Chronomètres"
 Cet onglet vous permet de lancer des chronomètres pour chaque tâche dans une liste UI. Vous pouvez également mettre en pause, remettre à zéro ou activer un compte à rebours pour les tâches qui ont une date limite. Dans la liste UI, vous pouvez afficher des informations telles que le nom, la couleur et l'état actuel de chaque tâche.
-<a href="https://zupimages.net/viewer.php?id=23/10/wpdn.png"><img src="https://zupimages.net/up/23/10/wpdn.png" alt="" /></a>
+<a href="https://zupimages.net/viewer.php?id=23/13/0m4g.png"><img src="https://zupimages.net/up/23/13/0m4g.png" alt="" /></a>
 
 
 ### Onglet "Options"
