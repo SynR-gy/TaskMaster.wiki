@@ -72,4 +72,4 @@ tt les réglage pour l'addon sont ici chemin d'export pour les taches , le volum
 <a href="https://zupimages.net/viewer.php?id=23/13/sta0.png"><img src="https://zupimages.net/up/23/13/sta0.png" alt="" /></a>
 ***
 ### Contribute
-Aidez-moi à maintenir Task Master et à jour en signalant tout problème ici , merci ! :-D:  ----https://github.com/synnrgy/Task_Master_Wiki/issues/1-----
+Aidez-moi à maintenir Task Master et à jour en signalant tout problème ici , merci ! :-D:  ----https://github.com/SynR-gy/TaskMaster/issues-----
