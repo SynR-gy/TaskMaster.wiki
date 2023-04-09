@@ -1,6 +1,7 @@
 ## Task Master
 
 ***
+Discord  : https://discord.gg/kXtgpmcCnR
 
 Task Master est un addon pour Blender qui vous permet de gérer facilement des tâches et des chronomètres dans votre workflow. Avec son interface intuitive et ses nombreuses fonctionnalités, il est l'outil parfait pour tout artiste ou animateur.
 
